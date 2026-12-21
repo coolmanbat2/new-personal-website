@@ -82,9 +82,11 @@ function Experiences() {
               and client follow-up.
             </li>
             <li>
-              Managed 200+ Salesforce leads and applied operational procedures to
-              support organized branch sales workflows and compliant client
-              service.
+              Managed 200+ Salesforce leads.
+            </li>
+            <li>
+              Applied operational procedures to support organized branch sales
+              workflows and compliant client service.
             </li>
           </ul>
         </InformationCard>
@@ -102,8 +104,11 @@ function Experiences() {
           <ul className="experience-bullets">
             <li>
               Supported frontline banking clients by explaining financial and
-              investment products, processing transactions with 97% accuracy, and
-              completing routine service requests using TD internal tools.
+              investment products.
+            </li>
+            <li>
+              Processed transactions with 97% accuracy and completed routine
+              service requests using TD internal tools.
             </li>
             <li>
               Resolved escalated customer issues involving cheque negotiation,

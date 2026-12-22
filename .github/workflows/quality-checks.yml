@@ -29,7 +29,7 @@ jobs:
       - name: Run tests
         env:
           CI: true
-        run: npm test -- --watchAll=false --passWithNoTests
+        run: npm test -- --watchAll=false
 
       - name: Build production artifact
         run: npm run build

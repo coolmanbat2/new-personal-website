@@ -9,10 +9,10 @@ function About() {
         <p>
           I&apos;m a software engineer at TD Bank focused on production
           reliability, workflow automation, and practical AI tooling. I develop
-          fixes for internal banking applications, investigate incidents
-          affecting systems used by more than 50,000 employees, and configure
-          AI-assisted knowledge workflows that help teams retrieve operational
-          information more effectively.
+          fixes for internal banking applications, and investigate incidents
+          affecting systems used by more than 50,000 employees. My personal
+          projects include Proxmox and Ansible infrastructure, network services,
+          Grafana monitoring, local LLM inference, and AI-assisted automation.
         </p>
         <p>
           My technical work includes Java and Spring Boot, Python, Docker,

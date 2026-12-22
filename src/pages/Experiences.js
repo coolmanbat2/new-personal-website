@@ -36,30 +36,31 @@ function Experiences() {
         >
           <ul className="experience-bullets">
             <li>
-              Engineered and deployed production fixes for recurring defects in
-              an enterprise credit-application platform (Java/Spring Boot,
-              MySQL), improving daily workflow stability for internal sales
-              teams.
+              Delivered production fixes for recurring defects in a
+              Java/Spring Boot credit-application platform, improving workflow
+              stability for internal sales teams.
             </li>
             <li>
-              Built an AI-assisted knowledge retrieval workflow indexing
-              Confluence runbooks, accelerating root-cause lookup and operational
-              triage during on-call rotations.
+              Used AI-assisted Confluence runbook guidance to support incident
+              research, root-cause investigation, and on-call triage.
             </li>
             <li>
-              Led production incident investigation and tracing using Splunk and
-              Dynatrace across enterprise systems serving 50,000+ employees,
-              coordinating root-cause analysis and escalation.
+              Investigated production incidents across services and downstream
+              dependencies for systems serving 50,000+ employees, using Splunk
+              and Dynatrace to trace failures.
             </li>
             <li>
-              Governed production release readiness across 10+ monthly
-              deployments, validating change-management compliance, rollback
-              procedures, and operational risk controls.
+              Validated change controls, rollback plans, and operational risk
+              for 10+ monthly deployments, supporting release readiness and
+              audit requirements.
             </li>
             <li>
-              Earned VP-level recognition for designing initiatives adopted by
-              TD&apos;s enterprise-wide cybersecurity volunteer program, creating
-              technical transition pathways for internal employees.
+              Earned VP-level recognition for cybersecurity volunteer-program
+              ideas adopted across the enterprise.
+            </li>
+            <li>
+              Gathered and provided information for team responses to audit and
+              business requests, following the requirements supplied.
             </li>
           </ul>
         </InformationCard>
@@ -77,16 +78,16 @@ function Experiences() {
         >
           <ul className="experience-bullets">
             <li>
-              Supported frontline personal-banking and credit-product workflows,
-              using financial-software applications to facilitate transactions
-              and client follow-up.
+              Applied Agile project-management methods to coordinate branch work
+              and improve project-completion efficiency by 20%.
             </li>
             <li>
-              Managed 200+ Salesforce leads.
+              Managed 200+ Salesforce leads, supporting branch sales workflows,
+              organized follow-up, and ongoing client relationships.
             </li>
             <li>
-              Applied operational procedures to support organized branch sales
-              workflows and compliant client service.
+              Used financial software and established operating procedures to
+              process banking transactions and support compliant client service.
             </li>
           </ul>
         </InformationCard>
@@ -103,17 +104,18 @@ function Experiences() {
         >
           <ul className="experience-bullets">
             <li>
-              Supported frontline banking clients by explaining financial and
-              investment products.
+              Presented financial and investment products, explaining available
+              options to frontline banking clients and responding to service
+              needs.
             </li>
             <li>
-              Processed transactions with 97% accuracy and completed routine
-              service requests using TD internal tools.
+              Processed customer transactions with 97% accuracy using TD
+              internal tools while following established banking procedures.
             </li>
             <li>
               Resolved escalated customer issues involving cheque negotiation,
               interest calculations, and account usage while maintaining an
-              average LEI score of 80%.
+              80% average on customer satisfaction.
             </li>
           </ul>
         </InformationCard>

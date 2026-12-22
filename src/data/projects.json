@@ -1,51 +1,45 @@
 {
   "featured": [
     {
-      "id": "local-llm-inference-lab",
-      "title": "Local LLM Inference & Performance Evaluation Lab",
+      "id": "self-hosted-ai-infrastructure-lab",
+      "title": "Self-Hosted AI and Infrastructure Lab",
+      "dates": "January 2024 - Present",
+      "location": "Toronto",
       "description": "",
       "highlights": [
-        "Configured and benchmarked local inference pipelines for multiple large language models (including Qwen3.8-27B) across GPU and constrained CPU execution paths.",
-        "Engineered a resource-constrained CPU inference configuration using AVX2 instruction passthrough, explicit OpenMP thread binding, and custom runtime settings to optimize execution under strict memory limits.",
-        "Profiled throughput, concurrency, and resource utilization across local and hosted inference providers to define latency-, privacy-, and cost-based workload routing criteria."
+        "Managed Proxmox-based virtualization and automated infrastructure tasks with Ansible.",
+        "Configured the homelab network with VLANs, firewall rules, and DNS.",
+        "Monitored Linux hosts with Grafana and managed storage and backups using Proxmox backup tools and rclone.",
+        "Configured local inference pipelines for multiple large language models, including Qwen3.8-27B, across GPU and CPU execution paths.",
+        "Restricted llama.cpp CPU inference to two virtual CPUs using Linux CPU affinity.",
+        "Added Ansible post-deployment checks for server health, model identity, and context size."
       ],
       "tags": [
+        "Linux",
+        "Proxmox",
+        "Ansible",
+        "VLANs",
+        "Grafana",
         "LLM Inference",
-        "AVX2",
-        "OpenMP",
-        "Performance"
+        "CPU Affinity"
       ]
     },
     {
       "id": "ai-automation-platform",
-      "title": "Personal AI Automation & Orchestration Platform",
+      "title": "Personal AI Automation and Orchestration Platform",
+      "dates": "January 2024 - Present",
+      "location": "Toronto",
       "description": "",
       "highlights": [
-        "Architected a modular automation platform combining LLM tool execution, browser automation, scheduled job pipelines, and semantic memory.",
-        "Automated recurring workflows for technical research, software-engineering market tracking, and media/trend analysis.",
-        "Integrated local Ollama models with hosted OpenRouter APIs to dynamically balance latency, reliability, privacy, and inference cost across heterogeneous workloads."
+        "Configured 11 recurring scheduled jobs for technical research, software-engineering market tracking, and media analysis.",
+        "Integrated local Ollama models into personal automation workflows.",
+        "Used browser automation to support personal research and media-analysis workflows."
       ],
       "tags": [
         "Agentic AI",
         "Ollama",
-        "OpenRouter",
-        "Semantic Memory"
-      ]
-    },
-    {
-      "id": "linux-reliability-homelab",
-      "title": "Self-Hosted Linux Infrastructure & Reliability Homelab",
-      "description": "",
-      "highlights": [
-        "Built and maintained a self-hosted Linux environment for containerized application deployment, service monitoring, and failure recovery.",
-        "Implemented an automated 3-2-1 backup strategy.",
-        "Applied scheduled patching and restart procedures to enforce high availability."
-      ],
-      "tags": [
-        "Docker",
-        "Linux",
-        "Reliability",
-        "Backup & Recovery"
+        "Scheduled Jobs",
+        "Browser Automation"
       ]
     }
   ],

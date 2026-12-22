@@ -20,15 +20,22 @@ function Main() {
             <Skill>Java (Spring Boot)</Skill>
             <Skill>Python</Skill>
             <Skill>SQL (MySQL)</Skill>
+            <Skill>JavaScript</Skill>
+            <Skill>VB.NET</Skill>
             <Skill>REST APIs</Skill>
             <Skill>Microservices</Skill>
             <Skill>Docker</Skill>
             <Skill>Linux</Skill>
-            <Skill>Agentic AI / RAG</Skill>
+            <Skill>Git</Skill>
+            <Skill>CI/CD</Skill>
+            <Skill>Agentic AI Workflows</Skill>
             <Skill>Ollama</Skill>
+            <Skill>LangFuse</Skill>
             <Skill>Dynatrace</Skill>
             <Skill>Splunk</Skill>
-            <Skill>Git</Skill>
+            <Skill>Jira</Skill>
+            <Skill>Confluence</Skill>
+            <Skill>Incident Response</Skill>
           </div>
         </div>
         <Image />

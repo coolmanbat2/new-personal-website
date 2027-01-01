@@ -113,7 +113,7 @@ function Experiences() {
               internal tools while following established banking procedures.
             </li>
             <li>
-              Resolved escalated customer issues involving cheque negotiation,
+              Resolved customer escalations involving cheque negotiation,
               interest calculations, and account usage while maintaining an
               80% average on customer satisfaction.
             </li>

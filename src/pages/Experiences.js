@@ -114,8 +114,8 @@ function Experiences() {
             </li>
             <li>
               Resolved customer escalations involving cheque negotiation,
-              interest calculations, and account usage while maintaining an
-              80% average on customer satisfaction.
+              interest calculations, and account usage; maintained an 80%
+              average on customer satisfaction.
             </li>
           </ul>
         </InformationCard>

@@ -24,6 +24,11 @@ function Project({ project, viewText }) {
         ) : null
       }
     >
+      {project.dates || project.location ? (
+        <div className="project-meta">
+          {[project.dates, project.location].filter(Boolean).join(" | ")}
+        </div>
+      ) : null}
       {description ? <div>{description}</div> : null}
       {highlights.length > 0 && (
         <ul className="project-highlights">
